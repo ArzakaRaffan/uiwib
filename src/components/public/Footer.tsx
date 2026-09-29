@@ -24,7 +24,7 @@ export default function Footer() {
               color: "#FFF5E1",
               lineHeight: 1.3,
             }}>
-              <p style={{ margin: 0 }}>Phone: +6281385800886 (Love)</p>
+              <p style={{ margin: 0 }}>Phone: </p>
               <p style={{ margin: 0 }}>Email: womeninbusiness.ui@gmail.com</p>
             </div>
             <div className="flex gap-3 mt-1" style={{ marginBottom: "1.5rem" }}>
